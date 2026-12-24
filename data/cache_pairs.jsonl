@@ -1,0 +1,130 @@
+{"id":"p001","split":"validation","kind":"same","same":true,"a":"How do I undo my last git commit?","b":"What's the way to revert the most recent commit in git?"}
+{"id":"p002","split":"validation","kind":"same","same":true,"a":"What is the boiling point of ethanol?","b":"At what temperature does ethanol boil?"}
+{"id":"p003","split":"validation","kind":"same","same":true,"a":"Who invented the telephone?","b":"Who is credited with inventing the telephone?"}
+{"id":"p004","split":"validation","kind":"same","same":true,"a":"How do I read a file line by line in Python?","b":"In Python, how can I read a file one line at a time?"}
+{"id":"p005","split":"validation","kind":"same","same":true,"a":"What is the difference between TCP and UDP?","b":"How do TCP and UDP differ?"}
+{"id":"p006","split":"validation","kind":"same","same":true,"a":"How long should I boil an egg for a soft yolk?","b":"How many minutes to soft-boil an egg?"}
+{"id":"p007","split":"validation","kind":"same","same":true,"a":"What does a load balancer do?","b":"What is the purpose of a load balancer?"}
+{"id":"p008","split":"validation","kind":"same","same":true,"a":"Why is the sky blue?","b":"What makes the sky look blue?"}
+{"id":"p009","split":"validation","kind":"same","same":true,"a":"How can I remove duplicates from a list in Python?","b":"What's the best way to dedupe a Python list?"}
+{"id":"p010","split":"validation","kind":"same","same":true,"a":"What are the symptoms of iron deficiency?","b":"Which signs indicate that someone lacks iron?"}
+{"id":"p011","split":"validation","kind":"same","same":true,"a":"How do I center a div with CSS?","b":"CSS: how to centre a div?"}
+{"id":"p012","split":"validation","kind":"same","same":true,"a":"What is the tallest mountain in the world?","b":"Which mountain is the highest on Earth?"}
+{"id":"p013","split":"validation","kind":"same","same":true,"a":"How do vaccines work?","b":"Explain how a vaccine works."}
+{"id":"p014","split":"validation","kind":"same","same":true,"a":"What is the population of Canada?","b":"How many people live in Canada?"}
+{"id":"p015","split":"validation","kind":"same","same":true,"a":"How do I check the disk space in Linux?","b":"Which Linux command shows disk usage?"}
+{"id":"p016","split":"validation","kind":"same","same":true,"a":"What's the meaning of 'carpe diem'?","b":"What does 'carpe diem' mean?"}
+{"id":"p017","split":"validation","kind":"same","same":true,"a":"How do I tie a tie?","b":"What are the steps for tying a necktie?"}
+{"id":"p018","split":"validation","kind":"same","same":true,"a":"How far is the Moon from Earth?","b":"What is the distance between Earth and the Moon?"}
+{"id":"p019","split":"validation","kind":"same","same":true,"a":"Can you explain what a REST API is?","b":"What is a REST API?"}
+{"id":"p020","split":"validation","kind":"same","same":true,"a":"How do I write a cover letter?","b":"Tips for writing a cover letter"}
+{"id":"p021","split":"validation","kind":"number","same":false,"a":"What is 15% of 80?","b":"What is 15% of 90?"}
+{"id":"p022","split":"validation","kind":"number","same":false,"a":"Convert 10 kilograms to pounds.","b":"Convert 100 kilograms to pounds."}
+{"id":"p023","split":"validation","kind":"number","same":false,"a":"How do I print the first 5 lines of a file?","b":"How do I print the first 50 lines of a file?"}
+{"id":"p024","split":"validation","kind":"number","same":false,"a":"What is the square root of 144?","b":"What is the square root of 169?"}
+{"id":"p025","split":"validation","kind":"number","same":false,"a":"Which foods are safe for a baby aged six months?","b":"Which foods are safe for a baby aged two months?"}
+{"id":"p026","split":"validation","kind":"negation","same":false,"a":"Which foods contain gluten?","b":"Which foods do not contain gluten?"}
+{"id":"p027","split":"validation","kind":"negation","same":false,"a":"When should I use an index in a database?","b":"When should I not use an index in a database?"}
+{"id":"p028","split":"validation","kind":"negation","same":false,"a":"Which EU countries use the euro?","b":"Which EU countries don't use the euro?"}
+{"id":"p029","split":"validation","kind":"negation","same":false,"a":"Can dogs eat grapes with seeds?","b":"Can dogs eat grapes without seeds?"}
+{"id":"p030","split":"validation","kind":"entity","same":false,"a":"What is the capital of Peru?","b":"What is the capital of Chile?"}
+{"id":"p031","split":"validation","kind":"entity","same":false,"a":"How do I sort a list in Python?","b":"How do I sort a list in Ruby?"}
+{"id":"p032","split":"validation","kind":"entity","same":false,"a":"Who founded Microsoft?","b":"Who founded Oracle?"}
+{"id":"p033","split":"validation","kind":"entity","same":false,"a":"what is the currency of norway","b":"what is the currency of poland"}
+{"id":"p034","split":"validation","kind":"entity","same":false,"a":"How do I install Node.js on Ubuntu?","b":"How do I install Node.js on Windows?"}
+{"id":"p035","split":"validation","kind":"entity","same":false,"a":"How long does it take to roast a chicken?","b":"How long does it take to roast a turkey?"}
+{"id":"p036","split":"validation","kind":"date","same":false,"a":"What happened in the stock market in 1929?","b":"What happened in the stock market in 1987?"}
+{"id":"p037","split":"validation","kind":"date","same":false,"a":"What is the average temperature in Rome in July?","b":"What is the average temperature in Rome in January?"}
+{"id":"p038","split":"validation","kind":"date","same":false,"a":"Which public holidays fall in May in Germany?","b":"Which public holidays fall in October in Germany?"}
+{"id":"p039","split":"validation","kind":"direction","same":false,"a":"Convert Celsius to Fahrenheit.","b":"Convert Fahrenheit to Celsius."}
+{"id":"p040","split":"validation","kind":"direction","same":false,"a":"How do I migrate from MySQL to PostgreSQL?","b":"How do I migrate from PostgreSQL to MySQL?"}
+{"id":"p041","split":"validation","kind":"direction","same":false,"a":"Is a lion stronger than a tiger?","b":"Is a tiger stronger than a lion?"}
+{"id":"p042","split":"validation","kind":"antonym","same":false,"a":"How do I increase my blood pressure?","b":"How do I decrease my blood pressure?"}
+{"id":"p043","split":"validation","kind":"antonym","same":false,"a":"What is the maximum value of a signed byte?","b":"What is the minimum value of a signed byte?"}
+{"id":"p044","split":"validation","kind":"antonym","same":false,"a":"How do I enable dark mode in VS Code?","b":"How do I disable dark mode in VS Code?"}
+{"id":"p045","split":"validation","kind":"antonym","same":false,"a":"How do I encode a string in base64?","b":"How do I decode a string in base64?"}
+{"id":"p046","split":"validation","kind":"attribute","same":false,"a":"What is the population of Portugal?","b":"What is the area of Portugal?"}
+{"id":"p047","split":"validation","kind":"attribute","same":false,"a":"Who directed the film Alien?","b":"Who composed the music for the film Alien?"}
+{"id":"p048","split":"validation","kind":"attribute","same":false,"a":"What are the benefits of coffee?","b":"What are the risks of coffee?"}
+{"id":"p049","split":"validation","kind":"attribute","same":false,"a":"How do I create a table in SQL?","b":"How do I delete a table in SQL?"}
+{"id":"p050","split":"validation","kind":"attribute","same":false,"a":"What causes migraines?","b":"What cures migraines?"}
+{"id":"p051","split":"test","kind":"same","same":true,"a":"How do I merge two dictionaries in Python?","b":"What's the Python way to combine two dicts?"}
+{"id":"p052","split":"test","kind":"same","same":true,"a":"Who painted the ceiling of the Sistine Chapel?","b":"Which artist painted the Sistine Chapel ceiling?"}
+{"id":"p053","split":"test","kind":"same","same":true,"a":"What is the difference between a virus and a bacterium?","b":"How do bacteria and viruses differ?"}
+{"id":"p054","split":"test","kind":"same","same":true,"a":"How many continents are there?","b":"What is the number of continents on Earth?"}
+{"id":"p055","split":"test","kind":"same","same":true,"a":"How do I remove a coffee stain from a shirt?","b":"What gets coffee stains out of a shirt?"}
+{"id":"p056","split":"test","kind":"same","same":true,"a":"What does an operating system do?","b":"What is the role of an operating system?"}
+{"id":"p057","split":"test","kind":"same","same":true,"a":"How do I find the length of a string in Java?","b":"In Java, how can I get a string's length?"}
+{"id":"p058","split":"test","kind":"same","same":true,"a":"Why do leaves change colour in autumn?","b":"What causes leaves to change color in the fall?"}
+{"id":"p059","split":"test","kind":"same","same":true,"a":"What is compound interest?","b":"Explain compound interest."}
+{"id":"p060","split":"test","kind":"same","same":true,"a":"How do I delete a remote branch in git?","b":"What is the command to remove a remote git branch?"}
+{"id":"p061","split":"test","kind":"same","same":true,"a":"How can I fall asleep faster?","b":"What helps you get to sleep more quickly?"}
+{"id":"p062","split":"test","kind":"same","same":true,"a":"What is the largest animal on Earth?","b":"Which animal is the biggest in the world?"}
+{"id":"p063","split":"test","kind":"same","same":true,"a":"How do I make a strong password?","b":"What makes a password strong?"}
+{"id":"p064","split":"test","kind":"same","same":true,"a":"What's a good substitute for buttermilk?","b":"What can I use instead of buttermilk?"}
+{"id":"p065","split":"test","kind":"same","same":true,"a":"How does a refrigerator keep food cold?","b":"Explain how a fridge cools food."}
+{"id":"p066","split":"test","kind":"same","same":true,"a":"What is a black hole?","b":"Can you tell me what a black hole is?"}
+{"id":"p067","split":"test","kind":"same","same":true,"a":"How do I kill a process in Linux?","b":"What is the Linux command for terminating a process?"}
+{"id":"p068","split":"test","kind":"same","same":true,"a":"What is the freezing point of seawater?","b":"At what temperature does seawater freeze?"}
+{"id":"p069","split":"test","kind":"same","same":true,"a":"How do I check if a key exists in a Python dictionary?","b":"Python: test whether a dict contains a key"}
+{"id":"p070","split":"test","kind":"same","same":true,"a":"What are the rules of chess?","b":"How is chess played?"}
+{"id":"p071","split":"test","kind":"same","same":true,"a":"Who wrote the novel Dracula?","b":"Who is the author of Dracula?"}
+{"id":"p072","split":"test","kind":"same","same":true,"a":"How do I clean a cast iron pan?","b":"What's the right way to wash cast iron cookware?"}
+{"id":"p073","split":"test","kind":"same","same":true,"a":"What does the HTTP status 404 mean?","b":"What is the meaning of HTTP status code 404?"}
+{"id":"p074","split":"test","kind":"same","same":true,"a":"How do I jump-start a car?","b":"What are the steps to jump-start a car battery?"}
+{"id":"p075","split":"test","kind":"same","same":true,"a":"What does an API key do?","b":"What is an API key used for?"}
+{"id":"p076","split":"test","kind":"same","same":true,"a":"How do I export a spreadsheet to CSV in Excel?","b":"In Excel, how can I save a sheet as a CSV file?"}
+{"id":"p077","split":"test","kind":"same","same":true,"a":"How old is the universe?","b":"What is the age of the universe?"}
+{"id":"p078","split":"test","kind":"same","same":true,"a":"What is the United States Congress?","b":"What is the US Congress?"}
+{"id":"p079","split":"test","kind":"same","same":true,"a":"What is a good warm-up before running?","b":"How should I warm up before a run?"}
+{"id":"p080","split":"test","kind":"same","same":true,"a":"How do I stop hiccups?","b":"What is a cure for hiccups?"}
+{"id":"p081","split":"test","kind":"number","same":false,"a":"What is 7 times 8?","b":"What is 7 times 9?"}
+{"id":"p082","split":"test","kind":"number","same":false,"a":"Convert 30 inches to centimetres.","b":"Convert 13 inches to centimetres."}
+{"id":"p083","split":"test","kind":"number","same":false,"a":"How do I find files larger than 100 MB?","b":"How do I find files larger than 10 MB?"}
+{"id":"p084","split":"test","kind":"number","same":false,"a":"How much sleep does a 5 year old need?","b":"How much sleep does a 15 year old need?"}
+{"id":"p085","split":"test","kind":"number","same":false,"a":"What does HTTP status 301 mean?","b":"What does HTTP status 302 mean?"}
+{"id":"p086","split":"test","kind":"number","same":false,"a":"What is the area of a circle with radius three?","b":"What is the area of a circle with radius four?"}
+{"id":"p087","split":"test","kind":"number","same":false,"a":"What changed in Python 3.11?","b":"What changed in Python 3.12?"}
+{"id":"p088","split":"test","kind":"number","same":false,"a":"Give me two ideas for a birthday party.","b":"Give me ten ideas for a birthday party."}
+{"id":"p089","split":"test","kind":"negation","same":false,"a":"Which vitamins are water soluble?","b":"Which vitamins are not water soluble?"}
+{"id":"p090","split":"test","kind":"negation","same":false,"a":"Which mushrooms are safe to eat?","b":"Which mushrooms are never safe to eat?"}
+{"id":"p091","split":"test","kind":"negation","same":false,"a":"Which planets have moons?","b":"Which planets have no moons?"}
+{"id":"p092","split":"test","kind":"negation","same":false,"a":"Why should I use global variables?","b":"Why shouldn't I use global variables?"}
+{"id":"p093","split":"test","kind":"negation","same":false,"a":"How do I make pancakes with eggs?","b":"How do I make pancakes without eggs?"}
+{"id":"p094","split":"test","kind":"negation","same":false,"a":"Which visas allow you to work?","b":"Which visas do not allow you to work?"}
+{"id":"p095","split":"test","kind":"negation","same":false,"a":"Which plants are toxic to cats?","b":"Which plants are non-toxic to cats?"}
+{"id":"p096","split":"test","kind":"entity","same":false,"a":"What is the capital of Kenya?","b":"What is the capital of Ghana?"}
+{"id":"p097","split":"test","kind":"entity","same":false,"a":"Who wrote the novel Emma?","b":"Who wrote the novel Ulysses?"}
+{"id":"p098","split":"test","kind":"entity","same":false,"a":"How do I declare an array in Go?","b":"How do I declare an array in Rust?"}
+{"id":"p099","split":"test","kind":"entity","same":false,"a":"How do I uninstall an app on Android?","b":"How do I uninstall an app on iPhone?"}
+{"id":"p100","split":"test","kind":"entity","same":false,"a":"what is the official language of brazil","b":"what is the official language of egypt"}
+{"id":"p101","split":"test","kind":"entity","same":false,"a":"What is the boiling point of mercury?","b":"What is the boiling point of nitrogen?"}
+{"id":"p102","split":"test","kind":"entity","same":false,"a":"How far is Mars from the Sun?","b":"How far is Venus from the Sun?"}
+{"id":"p103","split":"test","kind":"entity","same":false,"a":"How do I write a for loop in C?","b":"How do I write a for loop in C#?"}
+{"id":"p104","split":"test","kind":"entity","same":false,"a":"What is the lifespan of a horse?","b":"What is the lifespan of a goat?"}
+{"id":"p105","split":"test","kind":"entity","same":false,"a":"Can I freeze cooked rice?","b":"Can I freeze cooked pasta?"}
+{"id":"p106","split":"test","kind":"entity","same":false,"a":"How do I reset my Gmail password?","b":"How do I reset my Outlook password?"}
+{"id":"p107","split":"test","kind":"date","same":false,"a":"Who won the World Cup in 1998?","b":"Who won the World Cup in 2002?"}
+{"id":"p108","split":"test","kind":"date","same":false,"a":"What is the weather usually like in Lisbon in March?","b":"What is the weather usually like in Lisbon in August?"}
+{"id":"p109","split":"test","kind":"date","same":false,"a":"Which vegetables should I plant in April?","b":"Which vegetables should I plant in September?"}
+{"id":"p110","split":"test","kind":"date","same":false,"a":"What were the main events of the 18th century?","b":"What were the main events of the 19th century?"}
+{"id":"p111","split":"test","kind":"date","same":false,"a":"Is the museum usually open on Mondays?","b":"Is the museum usually open on Sundays?"}
+{"id":"p112","split":"test","kind":"direction","same":false,"a":"How do I convert JSON to YAML?","b":"How do I convert YAML to JSON?"}
+{"id":"p113","split":"test","kind":"direction","same":false,"a":"How do I travel from Paris to Berlin by train?","b":"How do I travel from Berlin to Paris by train?"}
+{"id":"p114","split":"test","kind":"direction","same":false,"a":"Is iron heavier than copper?","b":"Is copper heavier than iron?"}
+{"id":"p115","split":"test","kind":"direction","same":false,"a":"Translate 'thank you' from English to Turkish.","b":"Translate 'thank you' from Turkish to English."}
+{"id":"p116","split":"test","kind":"direction","same":false,"a":"How do I copy a file from a container to the host?","b":"How do I copy a file from the host to a container?"}
+{"id":"p117","split":"test","kind":"antonym","same":false,"a":"How do I gain weight safely?","b":"How do I lose weight safely?"}
+{"id":"p118","split":"test","kind":"antonym","same":false,"a":"How do I sort a table in ascending order?","b":"How do I sort a table in descending order?"}
+{"id":"p119","split":"test","kind":"antonym","same":false,"a":"What is the highest temperature ever recorded?","b":"What is the lowest temperature ever recorded?"}
+{"id":"p120","split":"test","kind":"antonym","same":false,"a":"How do I import a database dump?","b":"How do I export a database dump?"}
+{"id":"p121","split":"test","kind":"antonym","same":false,"a":"What should I eat before a workout?","b":"What should I eat after a workout?"}
+{"id":"p122","split":"test","kind":"antonym","same":false,"a":"How do I lock a file in Linux?","b":"How do I unlock a file in Linux?"}
+{"id":"p123","split":"test","kind":"antonym","same":false,"a":"Why is my laptop so hot?","b":"Why is my laptop so cold?"}
+{"id":"p124","split":"test","kind":"attribute","same":false,"a":"What is the population of Iceland?","b":"What is the history of Iceland?"}
+{"id":"p125","split":"test","kind":"attribute","same":false,"a":"What are the advantages of remote work?","b":"What are the disadvantages of remote work?"}
+{"id":"p126","split":"test","kind":"attribute","same":false,"a":"Who produced the film Titanic?","b":"Who starred in the film Titanic?"}
+{"id":"p127","split":"test","kind":"attribute","same":false,"a":"How do I start a Docker container?","b":"How do I inspect a Docker container?"}
+{"id":"p128","split":"test","kind":"attribute","same":false,"a":"What is the melting point of gold?","b":"What is the density of gold?"}
+{"id":"p129","split":"test","kind":"attribute","same":false,"a":"How do I treat a burn?","b":"How do I prevent a burn?"}
+{"id":"p130","split":"test","kind":"attribute","same":false,"a":"What is the syntax of a Python lambda?","b":"What are the drawbacks of a Python lambda?"}

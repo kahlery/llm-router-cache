@@ -1,0 +1,642 @@
+{
+ "date": "2026-12-25",
+ "machine": "Darwin arm64, Python 3.14.7",
+ "embedder": "BAAI/bge-small-en-v1.5",
+ "router": {
+  "thresholds": {
+   "heuristic": 0.47,
+   "classifier": 0.36,
+   "length_only_words": 10
+  },
+  "validation": {
+   "heuristic": {
+    "accuracy": 0.9792,
+    "accuracy_ci95": [
+     0.891,
+     0.996
+    ],
+    "hard_recall": 1.0,
+    "hard_recall_ci95": [
+     0.862,
+     1.0
+    ],
+    "small_share": 0.4792,
+    "confusion": {
+     "hard_to_large": 24,
+     "hard_to_small": 0,
+     "easy_to_large": 1,
+     "easy_to_small": 23
+    },
+    "hard_sent_to_small": []
+   },
+   "classifier": {
+    "accuracy": 1.0,
+    "accuracy_ci95": [
+     0.926,
+     1.0
+    ],
+    "hard_recall": 1.0,
+    "hard_recall_ci95": [
+     0.862,
+     1.0
+    ],
+    "small_share": 0.5,
+    "confusion": {
+     "hard_to_large": 24,
+     "hard_to_small": 0,
+     "easy_to_large": 0,
+     "easy_to_small": 24
+    },
+    "hard_sent_to_small": []
+   }
+  },
+  "test": {
+   "heuristic": {
+    "accuracy": 0.9722,
+    "accuracy_ci95": [
+     0.904,
+     0.992
+    ],
+    "hard_recall": 0.9722,
+    "hard_recall_ci95": [
+     0.858,
+     0.995
+    ],
+    "small_share": 0.5,
+    "confusion": {
+     "hard_to_large": 35,
+     "hard_to_small": 1,
+     "easy_to_large": 1,
+     "easy_to_small": 35
+    },
+    "hard_sent_to_small": [
+     "Is P equal to NP?"
+    ]
+   },
+   "classifier": {
+    "accuracy": 0.9861,
+    "accuracy_ci95": [
+     0.925,
+     0.998
+    ],
+    "hard_recall": 0.9722,
+    "hard_recall_ci95": [
+     0.858,
+     0.995
+    ],
+    "small_share": 0.5139,
+    "confusion": {
+     "hard_to_large": 35,
+     "hard_to_small": 1,
+     "easy_to_large": 0,
+     "easy_to_small": 36
+    },
+    "hard_sent_to_small": [
+     "Is P equal to NP?"
+    ]
+   },
+   "length_only": {
+    "accuracy": 0.8889,
+    "accuracy_ci95": [
+     0.796,
+     0.943
+    ],
+    "hard_recall": 0.9722,
+    "hard_recall_ci95": [
+     0.858,
+     0.995
+    ],
+    "small_share": 0.4167,
+    "confusion": {
+     "hard_to_large": 35,
+     "hard_to_small": 1,
+     "easy_to_large": 7,
+     "easy_to_small": 29
+    }
+   },
+   "always_small": {
+    "accuracy": 0.5,
+    "accuracy_ci95": [
+     0.387,
+     0.613
+    ],
+    "hard_recall": 0.0,
+    "hard_recall_ci95": [
+     0.0,
+     0.096
+    ],
+    "small_share": 1.0,
+    "confusion": {
+     "hard_to_large": 0,
+     "hard_to_small": 36,
+     "easy_to_large": 0,
+     "easy_to_small": 36
+    }
+   },
+   "always_large": {
+    "accuracy": 0.5,
+    "accuracy_ci95": [
+     0.387,
+     0.613
+    ],
+    "hard_recall": 1.0,
+    "hard_recall_ci95": [
+     0.904,
+     1.0
+    ],
+    "small_share": 0.0,
+    "confusion": {
+     "hard_to_large": 36,
+     "hard_to_small": 0,
+     "easy_to_large": 36,
+     "easy_to_small": 0
+    }
+   },
+   "random_same_share": {
+    "accuracy": 0.5005,
+    "hard_recall": 0.4852,
+    "small_share": 0.5153
+   }
+  },
+  "closest_cross_split_pair": {
+   "cosine": 0.791,
+   "test": "What is the default port of PostgreSQL?",
+   "other": "What is the default port for SSH?"
+  }
+ },
+ "cache": {
+  "test_pairs": {
+   "same": 30,
+   "different": 50
+  },
+  "threshold": 0.83,
+  "with_guard": {
+   "precision": 0.9286,
+   "recall": 0.8667,
+   "false_hit_rate": 0.04,
+   "true_hits": 26,
+   "false_hits": 2,
+   "false_hit_rate_ci95": [
+    0.011,
+    0.135
+   ]
+  },
+  "without_guard_same_threshold": {
+   "precision": 0.4615,
+   "recall": 1.0,
+   "false_hit_rate": 0.7,
+   "true_hits": 30,
+   "false_hits": 35
+  },
+  "without_guard_own_threshold": {
+   "threshold": 1.0,
+   "precision": null,
+   "recall": 0.0,
+   "false_hit_rate": 0.0,
+   "true_hits": 0,
+   "false_hits": 0
+  },
+  "false_hits_by_kind": {
+   "number": {
+    "pairs": 8,
+    "without_guard": 7,
+    "with_guard": 0
+   },
+   "negation": {
+    "pairs": 7,
+    "without_guard": 7,
+    "with_guard": 0
+   },
+   "entity": {
+    "pairs": 11,
+    "without_guard": 5,
+    "with_guard": 1
+   },
+   "date": {
+    "pairs": 5,
+    "without_guard": 3,
+    "with_guard": 0
+   },
+   "direction": {
+    "pairs": 5,
+    "without_guard": 5,
+    "with_guard": 0
+   },
+   "antonym": {
+    "pairs": 7,
+    "without_guard": 6,
+    "with_guard": 0
+   },
+   "attribute": {
+    "pairs": 7,
+    "without_guard": 2,
+    "with_guard": 1
+   }
+  },
+  "false_hits": [
+   [
+    "Can I freeze cooked rice?",
+    "Can I freeze cooked pasta?"
+   ],
+   [
+    "How do I treat a burn?",
+    "How do I prevent a burn?"
+   ]
+  ],
+  "paraphrases_rejected_by_guard": [
+   [
+    "How many continents are there?",
+    "What is the number of continents on Earth?"
+   ],
+   [
+    "Why do leaves change colour in autumn?",
+    "What causes leaves to change color in the fall?"
+   ],
+   [
+    "What is the largest animal on Earth?",
+    "Which animal is the biggest in the world?"
+   ],
+   [
+    "What is the United States Congress?",
+    "What is the US Congress?"
+   ]
+  ],
+  "sweep": [
+   {
+    "threshold": 0.7,
+    "with_guard": {
+     "precision": 0.7222,
+     "recall": 0.8667,
+     "false_hit_rate": 0.2,
+     "true_hits": 26,
+     "false_hits": 10
+    },
+    "without_guard": {
+     "precision": 0.3797,
+     "recall": 1.0,
+     "false_hit_rate": 0.98,
+     "true_hits": 30,
+     "false_hits": 49
+    }
+   },
+   {
+    "threshold": 0.72,
+    "with_guard": {
+     "precision": 0.7222,
+     "recall": 0.8667,
+     "false_hit_rate": 0.2,
+     "true_hits": 26,
+     "false_hits": 10
+    },
+    "without_guard": {
+     "precision": 0.3797,
+     "recall": 1.0,
+     "false_hit_rate": 0.98,
+     "true_hits": 30,
+     "false_hits": 49
+    }
+   },
+   {
+    "threshold": 0.74,
+    "with_guard": {
+     "precision": 0.7429,
+     "recall": 0.8667,
+     "false_hit_rate": 0.18,
+     "true_hits": 26,
+     "false_hits": 9
+    },
+    "without_guard": {
+     "precision": 0.3846,
+     "recall": 1.0,
+     "false_hit_rate": 0.96,
+     "true_hits": 30,
+     "false_hits": 48
+    }
+   },
+   {
+    "threshold": 0.76,
+    "with_guard": {
+     "precision": 0.7429,
+     "recall": 0.8667,
+     "false_hit_rate": 0.18,
+     "true_hits": 26,
+     "false_hits": 9
+    },
+    "without_guard": {
+     "precision": 0.3846,
+     "recall": 1.0,
+     "false_hit_rate": 0.96,
+     "true_hits": 30,
+     "false_hits": 48
+    }
+   },
+   {
+    "threshold": 0.78,
+    "with_guard": {
+     "precision": 0.7879,
+     "recall": 0.8667,
+     "false_hit_rate": 0.14,
+     "true_hits": 26,
+     "false_hits": 7
+    },
+    "without_guard": {
+     "precision": 0.4,
+     "recall": 1.0,
+     "false_hit_rate": 0.9,
+     "true_hits": 30,
+     "false_hits": 45
+    }
+   },
+   {
+    "threshold": 0.8,
+    "with_guard": {
+     "precision": 0.8125,
+     "recall": 0.8667,
+     "false_hit_rate": 0.12,
+     "true_hits": 26,
+     "false_hits": 6
+    },
+    "without_guard": {
+     "precision": 0.411,
+     "recall": 1.0,
+     "false_hit_rate": 0.86,
+     "true_hits": 30,
+     "false_hits": 43
+    }
+   },
+   {
+    "threshold": 0.82,
+    "with_guard": {
+     "precision": 0.8387,
+     "recall": 0.8667,
+     "false_hit_rate": 0.1,
+     "true_hits": 26,
+     "false_hits": 5
+    },
+    "without_guard": {
+     "precision": 0.4412,
+     "recall": 1.0,
+     "false_hit_rate": 0.76,
+     "true_hits": 30,
+     "false_hits": 38
+    }
+   },
+   {
+    "threshold": 0.84,
+    "with_guard": {
+     "precision": 0.9286,
+     "recall": 0.8667,
+     "false_hit_rate": 0.04,
+     "true_hits": 26,
+     "false_hits": 2
+    },
+    "without_guard": {
+     "precision": 0.4762,
+     "recall": 1.0,
+     "false_hit_rate": 0.66,
+     "true_hits": 30,
+     "false_hits": 33
+    }
+   },
+   {
+    "threshold": 0.86,
+    "with_guard": {
+     "precision": 0.9259,
+     "recall": 0.8333,
+     "false_hit_rate": 0.04,
+     "true_hits": 25,
+     "false_hits": 2
+    },
+    "without_guard": {
+     "precision": 0.5,
+     "recall": 0.9667,
+     "false_hit_rate": 0.58,
+     "true_hits": 29,
+     "false_hits": 29
+    }
+   },
+   {
+    "threshold": 0.88,
+    "with_guard": {
+     "precision": 1.0,
+     "recall": 0.7667,
+     "false_hit_rate": 0.0,
+     "true_hits": 23,
+     "false_hits": 0
+    },
+    "without_guard": {
+     "precision": 0.5294,
+     "recall": 0.9,
+     "false_hit_rate": 0.48,
+     "true_hits": 27,
+     "false_hits": 24
+    }
+   },
+   {
+    "threshold": 0.9,
+    "with_guard": {
+     "precision": 1.0,
+     "recall": 0.5333,
+     "false_hit_rate": 0.0,
+     "true_hits": 16,
+     "false_hits": 0
+    },
+    "without_guard": {
+     "precision": 0.5556,
+     "recall": 0.6667,
+     "false_hit_rate": 0.32,
+     "true_hits": 20,
+     "false_hits": 16
+    }
+   },
+   {
+    "threshold": 0.92,
+    "with_guard": {
+     "precision": 1.0,
+     "recall": 0.4667,
+     "false_hit_rate": 0.0,
+     "true_hits": 14,
+     "false_hits": 0
+    },
+    "without_guard": {
+     "precision": 0.6,
+     "recall": 0.6,
+     "false_hit_rate": 0.24,
+     "true_hits": 18,
+     "false_hits": 12
+    }
+   },
+   {
+    "threshold": 0.94,
+    "with_guard": {
+     "precision": 1.0,
+     "recall": 0.3,
+     "false_hit_rate": 0.0,
+     "true_hits": 9,
+     "false_hits": 0
+    },
+    "without_guard": {
+     "precision": 0.6,
+     "recall": 0.4,
+     "false_hit_rate": 0.16,
+     "true_hits": 12,
+     "false_hits": 8
+    }
+   },
+   {
+    "threshold": 0.96,
+    "with_guard": {
+     "precision": 1.0,
+     "recall": 0.1,
+     "false_hit_rate": 0.0,
+     "true_hits": 3,
+     "false_hits": 0
+    },
+    "without_guard": {
+     "precision": 0.4,
+     "recall": 0.1333,
+     "false_hit_rate": 0.12,
+     "true_hits": 4,
+     "false_hits": 6
+    }
+   },
+   {
+    "threshold": 0.98,
+    "with_guard": {
+     "precision": null,
+     "recall": 0.0,
+     "false_hit_rate": 0.0,
+     "true_hits": 0,
+     "false_hits": 0
+    },
+    "without_guard": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "false_hit_rate": 0.1,
+     "true_hits": 0,
+     "false_hits": 5
+    }
+   }
+  ]
+ },
+ "latency_ms": {
+  "embed one query": {
+   "p50": 5.955,
+   "p95": 10.97,
+   "p99": 12.629
+  },
+  "classifier router (vector given)": {
+   "p50": 0.012,
+   "p95": 0.019,
+   "p99": 0.037
+  },
+  "heuristic router": {
+   "p50": 0.009,
+   "p95": 0.016,
+   "p99": 0.019
+  },
+  "guard, one comparison": {
+   "p50": 0.032,
+   "p95": 0.053,
+   "p99": 0.061
+  },
+  "exact lookup, 1000 entries": {
+   "p50": 0.008,
+   "p95": 0.009,
+   "p99": 0.015
+  },
+  "semantic lookup, 1000 entries": {
+   "p50": 0.675,
+   "p95": 0.839,
+   "p99": 1.173
+  },
+  "exact lookup, 10000 entries": {
+   "p50": 0.006,
+   "p95": 0.009,
+   "p99": 0.012
+  },
+  "semantic lookup, 10000 entries": {
+   "p50": 9.657,
+   "p95": 11.222,
+   "p99": 12.488
+  },
+  "gateway miss, instant fake model": {
+   "p50": 9.046,
+   "p95": 15.074,
+   "p99": 21.752
+  },
+  "gateway exact hit": {
+   "p50": 0.134,
+   "p95": 0.295,
+   "p99": 0.342
+  }
+ },
+ "replay_simulation": {
+  "assumptions": {
+   "requests": 2000,
+   "seed": 0,
+   "one_off_share": 0.5,
+   "popularity": "Zipf with exponent 1 over the repeating questions",
+   "input_tokens": "200 for the system prompt plus 1.4 per query word",
+   "output_tokens": {
+    "easy": 150,
+    "hard": 900
+   },
+   "same_tokens_on_both_models": true,
+   "small_model_escalation_rate": 0.05,
+   "prices_as_of": "2026-12-10",
+   "hard_share": 0.1495
+  },
+  "results": {
+   "always large, no cache": {
+    "cost_usd": 12.1929,
+    "exact_hits": 0.0,
+    "semantic_hits": 0.0,
+    "wrong_cached_answers": 0,
+    "hard_answered_by_small": 0,
+    "saving": 0.0
+   },
+   "always small, no cache": {
+    "cost_usd": 0.9533,
+    "exact_hits": 0.0,
+    "semantic_hits": 0.0,
+    "wrong_cached_answers": 0,
+    "hard_answered_by_small": 284,
+    "saving": 0.9218
+   },
+   "router only": {
+    "cost_usd": 6.2508,
+    "exact_hits": 0.0,
+    "semantic_hits": 0.0,
+    "wrong_cached_answers": 0,
+    "hard_answered_by_small": 4,
+    "saving": 0.4873
+   },
+   "cache only (always large)": {
+    "cost_usd": 7.4937,
+    "exact_hits": 0.39,
+    "semantic_hits": 0.026,
+    "wrong_cached_answers": 8,
+    "hard_answered_by_small": 0,
+    "saving": 0.3854
+   },
+   "router and exact cache": {
+    "cost_usd": 4.1365,
+    "exact_hits": 0.4115,
+    "semantic_hits": 0.0,
+    "wrong_cached_answers": 0,
+    "hard_answered_by_small": 5,
+    "saving": 0.6607
+   },
+   "router and both caches": {
+    "cost_usd": 4.1317,
+    "exact_hits": 0.39,
+    "semantic_hits": 0.026,
+    "wrong_cached_answers": 8,
+    "hard_answered_by_small": 5,
+    "saving": 0.6611
+   }
+  }
+ },
+ "answer_quality": "not measured: needs a credential, see lrc eval --live-quality"
+}

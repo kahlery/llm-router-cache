@@ -1,0 +1,240 @@
+{"id":"q001","split":"train","topic":"geography","label":"easy","query":"What is the capital of Mongolia?"}
+{"id":"q002","split":"train","topic":"geography","label":"easy","query":"Which ocean lies between Africa and Australia?"}
+{"id":"q003","split":"train","topic":"geography","label":"easy","query":"Name the longest river in South America."}
+{"id":"q004","split":"train","topic":"geography","label":"hard","query":"Why did so many large cities develop on rivers rather than coasts, and where does that explanation fail?"}
+{"id":"q005","split":"train","topic":"geography","label":"hard","query":"A country is landlocked, mountainous and has two neighbours in conflict. Propose a trade route strategy and weigh the risks of each option."}
+{"id":"q006","split":"train","topic":"geography","label":"hard","query":"Compare how plate tectonics and climate each shaped the population distribution of Chile and Japan."}
+{"id":"q007","split":"train","topic":"arithmetic","label":"easy","query":"What is 18% of 250?"}
+{"id":"q008","split":"train","topic":"arithmetic","label":"easy","query":"Convert 5 miles to kilometres."}
+{"id":"q009","split":"train","topic":"arithmetic","label":"easy","query":"How many seconds are there in a day?"}
+{"id":"q010","split":"train","topic":"arithmetic","label":"hard","query":"Prove that the square root of 2 is irrational."}
+{"id":"q011","split":"train","topic":"arithmetic","label":"hard","query":"Three friends split a bill so that Ann pays twice what Bob pays and Cem pays 10 more than Bob; after a 15% tip the total is 161. How much did each pay before tip?"}
+{"id":"q012","split":"train","topic":"arithmetic","label":"hard","query":"Find all integer solutions of 3x + 5y = 47 with x and y positive, and show that there are no others."}
+{"id":"q013","split":"train","topic":"python_basics","label":"easy","query":"How do I reverse a list in Python?"}
+{"id":"q014","split":"train","topic":"python_basics","label":"easy","query":"What does the len function return for a dictionary?"}
+{"id":"q015","split":"train","topic":"python_basics","label":"easy","query":"Write a one-line Python expression that squares every number in a list called xs."}
+{"id":"q016","split":"train","topic":"python_basics","label":"hard","query":"My asyncio service gradually stops accepting connections after a few hours but CPU stays idle. How would you find the cause?"}
+{"id":"q017","split":"train","topic":"python_basics","label":"hard","query":"Design a plugin system for a Python CLI that loads third-party extensions safely, and explain the trade-offs between entry points and dynamic imports."}
+{"id":"q018","split":"train","topic":"python_basics","label":"hard","query":"Refactor a 600-line function that mixes parsing, database writes and email sending: give a step-by-step plan that keeps production running throughout."}
+{"id":"q019","split":"train","topic":"chemistry","label":"easy","query":"What is the chemical symbol for potassium?"}
+{"id":"q020","split":"train","topic":"chemistry","label":"easy","query":"At what temperature does water boil at sea level in Celsius?"}
+{"id":"q021","split":"train","topic":"chemistry","label":"easy","query":"What is the pH of a neutral solution?"}
+{"id":"q022","split":"train","topic":"chemistry","label":"hard","query":"Explain step by step why ice floats, starting from hydrogen bond geometry, and predict what lakes would look like if it did not."}
+{"id":"q023","split":"train","topic":"chemistry","label":"hard","query":"A buffer made from 0.2 M acetic acid and 0.1 M sodium acetate receives 10 mL of 1 M HCl per litre. Work out the pH change."}
+{"id":"q024","split":"train","topic":"chemistry","label":"hard","query":"Evaluate three routes for making ammonia without fossil fuels and argue which is most likely to scale by cost and energy use."}
+{"id":"q025","split":"train","topic":"history_modern","label":"easy","query":"In which year did the Berlin Wall fall?"}
+{"id":"q026","split":"train","topic":"history_modern","label":"easy","query":"Who was the first person to walk on the Moon?"}
+{"id":"q027","split":"train","topic":"history_modern","label":"easy","query":"What does NATO stand for?"}
+{"id":"q028","split":"train","topic":"history_modern","label":"hard","query":"To what extent was the First World War caused by alliance systems rather than domestic politics? Argue both sides."}
+{"id":"q029","split":"train","topic":"history_modern","label":"hard","query":"Assess whether the Marshall Plan was decisive for European recovery, considering the counterfactual."}
+{"id":"q030","split":"train","topic":"history_modern","label":"hard","query":"Compare the collapse of the Soviet Union with the end of the Ottoman Empire, and draw out which causes were structural."}
+{"id":"q031","split":"train","topic":"sql","label":"easy","query":"Which SQL keyword removes duplicate rows from a result?"}
+{"id":"q032","split":"train","topic":"sql","label":"easy","query":"What does the acronym SQL stand for?"}
+{"id":"q033","split":"train","topic":"sql","label":"easy","query":"Write a SQL query that counts the rows in a table named orders."}
+{"id":"q034","split":"train","topic":"sql","label":"hard","query":"This query became slow after the table grew to 200 million rows even though the indexed column is in the WHERE clause. What are the possible reasons and how do I tell them apart?"}
+{"id":"q035","split":"train","topic":"sql","label":"hard","query":"Design a schema for multi-currency invoices with partial refunds and an audit trail, and justify the normalisation choices."}
+{"id":"q036","split":"train","topic":"sql","label":"hard","query":"Two transactions occasionally deadlock when updating stock and orders. Explain how it happens and compare three fixes."}
+{"id":"q037","split":"train","topic":"cooking","label":"easy","query":"How many tablespoons are in a cup?"}
+{"id":"q038","split":"train","topic":"cooking","label":"easy","query":"What temperature should I bake cookies at?"}
+{"id":"q039","split":"train","topic":"cooking","label":"easy","query":"What is a roux?"}
+{"id":"q040","split":"train","topic":"cooking","label":"hard","query":"Plan a five-course dinner for eight people with one vegan, one coeliac guest and a single oven, including a timeline."}
+{"id":"q041","split":"train","topic":"cooking","label":"hard","query":"My sourdough is dense with a gummy crumb although the starter doubles in four hours. Diagnose the likely causes in order and how to test each."}
+{"id":"q042","split":"train","topic":"cooking","label":"hard","query":"Adapt a croissant recipe for a kitchen at 30 degrees Celsius and explain how each change affects lamination."}
+{"id":"q043","split":"train","topic":"grammar","label":"easy","query":"What is the plural of 'analysis'?"}
+{"id":"q044","split":"train","topic":"grammar","label":"easy","query":"Correct the spelling of 'recieve'."}
+{"id":"q045","split":"train","topic":"grammar","label":"easy","query":"Is 'quickly' an adverb or an adjective?"}
+{"id":"q046","split":"train","topic":"grammar","label":"hard","query":"Rewrite a legal indemnity clause so that a teenager can follow it without losing any obligation or exception, and point out where simplification is risky."}
+{"id":"q047","split":"train","topic":"grammar","label":"hard","query":"Why do English modal verbs lack infinitives? Trace the development and compare with German."}
+{"id":"q048","split":"train","topic":"grammar","label":"hard","query":"Analyse how the narrator's unreliability is built through tense shifts in a first-person story, and suggest how to make it subtler."}
+{"id":"q049","split":"train","topic":"networking","label":"easy","query":"What port does HTTPS use by default?"}
+{"id":"q050","split":"train","topic":"networking","label":"easy","query":"What does DNS stand for?"}
+{"id":"q051","split":"train","topic":"networking","label":"easy","query":"What is the loopback address in IPv4?"}
+{"id":"q052","split":"train","topic":"networking","label":"hard","query":"Users in one region see intermittent 30-second stalls on uploads, but downloads are fine and packet loss looks normal. How would you investigate?"}
+{"id":"q053","split":"train","topic":"networking","label":"hard","query":"Compare BGP anycast with DNS-based load balancing for a global API that needs failover under a minute."}
+{"id":"q054","split":"train","topic":"networking","label":"hard","query":"Derive the maximum TCP throughput on a link with 80 ms round-trip time and a 64 KB window, then discuss what changes with window scaling and 0.1% loss."}
+{"id":"q055","split":"train","topic":"biology","label":"easy","query":"How many chromosomes do humans normally have?"}
+{"id":"q056","split":"train","topic":"biology","label":"easy","query":"What organelle produces most of a cell's ATP?"}
+{"id":"q057","split":"train","topic":"biology","label":"easy","query":"What do you call an animal that eats only plants?"}
+{"id":"q058","split":"train","topic":"biology","label":"hard","query":"Explain why sickle cell disease persists in some populations, and model what happens to the allele frequency if malaria disappears."}
+{"id":"q059","split":"train","topic":"biology","label":"hard","query":"Design an experiment to separate genetic from environmental effects on plant height, including controls and the statistics you would use."}
+{"id":"q060","split":"train","topic":"biology","label":"hard","query":"Critique the claim that antibiotics resistance would vanish if we stopped using antibiotics in farming."}
+{"id":"q061","split":"train","topic":"finance_basics","label":"easy","query":"What does APR stand for?"}
+{"id":"q062","split":"train","topic":"finance_basics","label":"easy","query":"What is a dividend?"}
+{"id":"q063","split":"train","topic":"finance_basics","label":"easy","query":"What is the formula for simple interest?"}
+{"id":"q064","split":"train","topic":"finance_basics","label":"hard","query":"Should a startup with 14 months of runway raise a down round now or cut staff and wait? Lay out the decision with numbers and assumptions."}
+{"id":"q065","split":"train","topic":"finance_basics","label":"hard","query":"Derive the present value of a growing perpetuity and explain when the formula breaks down."}
+{"id":"q066","split":"train","topic":"finance_basics","label":"hard","query":"Compare leasing and buying a delivery fleet of 20 vans over six years, accounting for tax, maintenance and resale uncertainty."}
+{"id":"q067","split":"train","topic":"git","label":"easy","query":"How do I create a new branch in git?"}
+{"id":"q068","split":"train","topic":"git","label":"easy","query":"What does git stash do?"}
+{"id":"q069","split":"train","topic":"git","label":"easy","query":"Which git command shows the commit history?"}
+{"id":"q070","split":"train","topic":"git","label":"hard","query":"Our team of 40 merges into a long-lived release branch and hits conflicts daily. Recommend a branching model and a migration path."}
+{"id":"q071","split":"train","topic":"git","label":"hard","query":"A secret was committed six months ago and the repository has 200 forks. Work out a complete response plan."}
+{"id":"q072","split":"train","topic":"git","label":"hard","query":"Explain how git's merge algorithm can silently produce wrong code without any conflict, with an example and ways to detect it."}
+{"id":"q073","split":"train","topic":"astronomy","label":"easy","query":"Which planet is the largest in the solar system?"}
+{"id":"q074","split":"train","topic":"astronomy","label":"easy","query":"How long does light from the Sun take to reach Earth?"}
+{"id":"q075","split":"train","topic":"astronomy","label":"easy","query":"What is a light-year?"}
+{"id":"q076","split":"train","topic":"astronomy","label":"hard","query":"Derive the orbital period of a satellite 400 km above Earth from first principles."}
+{"id":"q077","split":"train","topic":"astronomy","label":"hard","query":"Why is the night sky dark if the universe contains so many stars? Evaluate the competing explanations."}
+{"id":"q078","split":"train","topic":"astronomy","label":"hard","query":"Compare transit and radial velocity methods for finding exoplanets and decide which to fund for small, cool stars."}
+{"id":"q079","split":"train","topic":"music","label":"easy","query":"How many strings does a standard violin have?"}
+{"id":"q080","split":"train","topic":"music","label":"easy","query":"What does 'allegro' mean?"}
+{"id":"q081","split":"train","topic":"music","label":"easy","query":"How many beats does a whole note get in 4/4 time?"}
+{"id":"q082","split":"train","topic":"music","label":"hard","query":"Reharmonise a 12-bar blues so that it modulates to a distant key and returns, explaining the function of each chord."}
+{"id":"q083","split":"train","topic":"music","label":"hard","query":"Why does equal temperament make every interval except the octave slightly wrong, and why did it win anyway?"}
+{"id":"q084","split":"train","topic":"music","label":"hard","query":"Create a 12-week practice plan for an adult beginner who wants to play a Chopin nocturne, with checkpoints and fallback options."}
+{"id":"q085","split":"train","topic":"security","label":"easy","query":"What does XSS stand for?"}
+{"id":"q086","split":"train","topic":"security","label":"easy","query":"What is two-factor authentication?"}
+{"id":"q087","split":"train","topic":"security","label":"easy","query":"What is the default port for SSH?"}
+{"id":"q088","split":"train","topic":"security","label":"hard","query":"Threat-model a mobile banking app that supports offline payments and rank the mitigations."}
+{"id":"q089","split":"train","topic":"security","label":"hard","query":"We store sessions in JWTs and need immediate logout across devices. Compare the possible designs and their failure modes."}
+{"id":"q090","split":"train","topic":"security","label":"hard","query":"An alert shows a service account reading 10 times more objects than usual, at normal hours. Reason through benign and malicious explanations and what evidence would separate them."}
+{"id":"q091","split":"train","topic":"travel","label":"easy","query":"What currency is used in Switzerland?"}
+{"id":"q092","split":"train","topic":"travel","label":"easy","query":"What is the time difference between London and Tokyo in winter?"}
+{"id":"q093","split":"train","topic":"travel","label":"easy","query":"Translate 'good morning' into Spanish."}
+{"id":"q094","split":"train","topic":"travel","label":"hard","query":"Plan ten days in Japan for two adults and a toddler with a limited budget, avoiding more than two hotel changes, and explain the compromises."}
+{"id":"q095","split":"train","topic":"travel","label":"hard","query":"Compare flying and taking night trains across Europe for a team of twelve in terms of cost, emissions and lost working time."}
+{"id":"q096","split":"train","topic":"travel","label":"hard","query":"My connecting flight was missed because of a strike and the two legs were on separate tickets. Work through what I can claim and from whom."}
+{"id":"q097","split":"train","topic":"statistics","label":"easy","query":"What is the median of 3, 9, 4, 1 and 7?"}
+{"id":"q098","split":"train","topic":"statistics","label":"easy","query":"What does a p-value below 0.05 usually indicate?"}
+{"id":"q099","split":"train","topic":"statistics","label":"easy","query":"What is the formula for the mean?"}
+{"id":"q100","split":"train","topic":"statistics","label":"hard","query":"Our A/B test shows a 3% lift at p = 0.04 after we checked it daily for two weeks. Can we trust it? Explain and propose an analysis."}
+{"id":"q101","split":"train","topic":"statistics","label":"hard","query":"Show why the sample variance divides by n - 1."}
+{"id":"q102","split":"train","topic":"statistics","label":"hard","query":"Two hospitals have opposite rankings depending on whether patients are grouped by severity. Explain the paradox and decide which hospital to recommend."}
+{"id":"q103","split":"train","topic":"javascript","label":"easy","query":"How do I convert a string to a number in JavaScript?"}
+{"id":"q104","split":"train","topic":"javascript","label":"easy","query":"What does JSON.parse do?"}
+{"id":"q105","split":"train","topic":"javascript","label":"easy","query":"Which array method adds an element to the end in JavaScript?"}
+{"id":"q106","split":"train","topic":"javascript","label":"hard","query":"Implement a debounce that supports cancellation, leading and trailing calls and promise results, and explain the edge cases."}
+{"id":"q107","split":"train","topic":"javascript","label":"hard","query":"The page freezes for two seconds only on the first scroll in Safari. How do I narrow it down?"}
+{"id":"q108","split":"train","topic":"javascript","label":"hard","query":"Should we migrate a 300-component app from class components to hooks all at once or gradually? Weigh the options."}
+{"id":"q109","split":"train","topic":"health","label":"easy","query":"How many bones are in the adult human body?"}
+{"id":"q110","split":"train","topic":"health","label":"easy","query":"What is the normal resting heart rate range for adults?"}
+{"id":"q111","split":"train","topic":"health","label":"easy","query":"What vitamin does sunlight help the body produce?"}
+{"id":"q112","split":"train","topic":"health","label":"hard","query":"Explain how insulin resistance develops at the level of cells and organs, and why the timeline differs between people."}
+{"id":"q113","split":"train","topic":"health","label":"hard","query":"Design a weekly training plan for someone recovering from a knee ligament tear who also has asthma, with criteria for progressing."}
+{"id":"q114","split":"train","topic":"health","label":"hard","query":"Studies disagree about moderate alcohol and heart disease. Explain how confounding could create the disagreement and what study would settle it."}
+{"id":"q115","split":"train","topic":"philosophy","label":"easy","query":"Who wrote 'The Republic'?"}
+{"id":"q116","split":"train","topic":"philosophy","label":"easy","query":"What does 'a priori' mean?"}
+{"id":"q117","split":"train","topic":"philosophy","label":"easy","query":"Which philosopher said 'I think, therefore I am'?"}
+{"id":"q118","split":"train","topic":"philosophy","label":"hard","query":"Is it ever rational to act against your own preferences? Defend a position and answer the strongest objection."}
+{"id":"q119","split":"train","topic":"philosophy","label":"hard","query":"Reconcile free will with determinism, or show why it cannot be done."}
+{"id":"q120","split":"train","topic":"philosophy","label":"hard","query":"Apply utilitarian and Kantian reasoning to a hospital that must allocate one ventilator, and identify where they truly conflict."}
+{"id":"q121","split":"validation","topic":"physics","label":"easy","query":"What is the SI unit of force?"}
+{"id":"q122","split":"validation","topic":"physics","label":"easy","query":"What is the speed of light in a vacuum?"}
+{"id":"q123","split":"validation","topic":"physics","label":"easy","query":"State Newton's second law."}
+{"id":"q124","split":"validation","topic":"physics","label":"hard","query":"A ladder leans against a frictionless wall. Derive the minimum floor friction that keeps it from slipping when a person climbs to the top."}
+{"id":"q125","split":"validation","topic":"physics","label":"hard","query":"Why can't anything with mass reach the speed of light? Build the argument without assuming the answer."}
+{"id":"q126","split":"validation","topic":"physics","label":"hard","query":"Compare tokamaks and stellarators and judge which is closer to a practical power plant."}
+{"id":"q127","split":"validation","topic":"linux","label":"easy","query":"How do I list hidden files in Linux?"}
+{"id":"q128","split":"validation","topic":"linux","label":"easy","query":"What does chmod 755 mean?"}
+{"id":"q129","split":"validation","topic":"linux","label":"easy","query":"Which command prints the current working directory?"}
+{"id":"q130","split":"validation","topic":"linux","label":"hard","query":"A server has free memory but processes are being killed for lack of memory. Explain how that can be and how to confirm it."}
+{"id":"q131","split":"validation","topic":"linux","label":"hard","query":"Plan a zero-downtime move of 80 services from cron to systemd timers, including rollback."}
+{"id":"q132","split":"validation","topic":"linux","label":"hard","query":"Load average is 60 on an 8-core machine while CPU usage is 10%. What is going on and what do you check first?"}
+{"id":"q133","split":"validation","topic":"literature","label":"easy","query":"Who wrote 'Pride and Prejudice'?"}
+{"id":"q134","split":"validation","topic":"literature","label":"easy","query":"What is a haiku?"}
+{"id":"q135","split":"validation","topic":"literature","label":"easy","query":"In which century did Shakespeare write 'Hamlet'?"}
+{"id":"q136","split":"validation","topic":"literature","label":"hard","query":"Compare how Orwell and Huxley imagine control, and argue which one describes social media better."}
+{"id":"q137","split":"validation","topic":"literature","label":"hard","query":"Is Hamlet's delay a flaw in the character or in the play? Build a case from the text."}
+{"id":"q138","split":"validation","topic":"literature","label":"hard","query":"Outline a novel in which three narrators give contradictory accounts of one night, and explain how the reader can work out the truth."}
+{"id":"q139","split":"validation","topic":"docker","label":"easy","query":"What command lists running Docker containers?"}
+{"id":"q140","split":"validation","topic":"docker","label":"easy","query":"What is a Docker image?"}
+{"id":"q141","split":"validation","topic":"docker","label":"easy","query":"How do I stop a Docker container?"}
+{"id":"q142","split":"validation","topic":"docker","label":"hard","query":"Our image is 2.8 GB and builds take 25 minutes. Work out a plan to bring both down without breaking reproducibility."}
+{"id":"q143","split":"validation","topic":"docker","label":"hard","query":"Containers can reach the internet but not each other after a host reboot. Diagnose it."}
+{"id":"q144","split":"validation","topic":"docker","label":"hard","query":"Should we run our stateful database in containers in production? Weigh the operational trade-offs."}
+{"id":"q145","split":"validation","topic":"economics","label":"easy","query":"What does GDP stand for?"}
+{"id":"q146","split":"validation","topic":"economics","label":"easy","query":"What is inflation?"}
+{"id":"q147","split":"validation","topic":"economics","label":"easy","query":"What is the law of demand?"}
+{"id":"q148","split":"validation","topic":"economics","label":"hard","query":"Would a universal basic income of 1000 per month raise prices enough to cancel itself out? Reason through the mechanisms."}
+{"id":"q149","split":"validation","topic":"economics","label":"hard","query":"Analyse who really pays a tariff on imported steel, using elasticities."}
+{"id":"q150","split":"validation","topic":"economics","label":"hard","query":"Compare rent control with housing vouchers for a fast-growing city and recommend one with conditions."}
+{"id":"q151","split":"validation","topic":"machine_learning","label":"easy","query":"What does CNN stand for in machine learning?"}
+{"id":"q152","split":"validation","topic":"machine_learning","label":"easy","query":"What is overfitting?"}
+{"id":"q153","split":"validation","topic":"machine_learning","label":"easy","query":"Which activation function outputs max(0, x)?"}
+{"id":"q154","split":"validation","topic":"machine_learning","label":"hard","query":"Derive the gradient of softmax cross-entropy with respect to the logits."}
+{"id":"q155","split":"validation","topic":"machine_learning","label":"hard","query":"Validation loss improves but the deployed model performs worse than the old one. List hypotheses and a test for each."}
+{"id":"q156","split":"validation","topic":"machine_learning","label":"hard","query":"Choose between fine-tuning and retrieval for a support bot whose documents change weekly, and defend the choice."}
+{"id":"q157","split":"validation","topic":"law_and_policy","label":"easy","query":"What does GDPR stand for?"}
+{"id":"q158","split":"validation","topic":"law_and_policy","label":"easy","query":"What is a patent?"}
+{"id":"q159","split":"validation","topic":"law_and_policy","label":"easy","query":"How long does copyright usually last after the author's death in the EU?"}
+{"id":"q160","split":"validation","topic":"law_and_policy","label":"hard","query":"A contractor in another country wrote part of our code without a contract. Analyse who owns it and what we should do before a sale."}
+{"id":"q161","split":"validation","topic":"law_and_policy","label":"hard","query":"Draft a data retention policy for a clinic that balances deletion requests with medical record duties, and explain the conflicts."}
+{"id":"q162","split":"validation","topic":"law_and_policy","label":"hard","query":"Should online platforms be liable for user content? Compare two regulatory models and their side effects."}
+{"id":"q163","split":"validation","topic":"gardening","label":"easy","query":"How often should I water a cactus?"}
+{"id":"q164","split":"validation","topic":"gardening","label":"easy","query":"What does a perennial plant mean?"}
+{"id":"q165","split":"validation","topic":"gardening","label":"easy","query":"What month do you usually plant tulip bulbs in the northern hemisphere?"}
+{"id":"q166","split":"validation","topic":"gardening","label":"hard","query":"My tomato leaves curl and yellow from the bottom up although I water daily. Work through the possible causes and how to separate them."}
+{"id":"q167","split":"validation","topic":"gardening","label":"hard","query":"Design a four-bed crop rotation for a small, shady, clay garden and justify the order."}
+{"id":"q168","split":"validation","topic":"gardening","label":"hard","query":"Is peat-free compost really better for the climate once transport and yield are included? Build the comparison."}
+{"id":"q169","split":"test","topic":"sports","label":"easy","query":"How many players does a football team have on the pitch?"}
+{"id":"q170","split":"test","topic":"sports","label":"easy","query":"How long is a marathon in kilometres?"}
+{"id":"q171","split":"test","topic":"sports","label":"easy","query":"How many points is a touchdown worth?"}
+{"id":"q172","split":"test","topic":"sports","label":"hard","query":"Our youth team loses most matches in the last 15 minutes. Analyse possible causes and design a six-week plan to test and fix them."}
+{"id":"q173","split":"test","topic":"sports","label":"hard","query":"Was the introduction of video refereeing good for football? Weigh accuracy, flow and fairness."}
+{"id":"q174","split":"test","topic":"sports","label":"hard","query":"Work out a fair tie-break rule for a round-robin of five teams where three finish level and have beaten each other in a cycle."}
+{"id":"q175","split":"test","topic":"weather_science","label":"easy","query":"What instrument measures air pressure?"}
+{"id":"q176","split":"test","topic":"weather_science","label":"easy","query":"What is the name of the scale used for tornado strength?"}
+{"id":"q177","split":"test","topic":"weather_science","label":"easy","query":"What gas makes up most of Earth's atmosphere?"}
+{"id":"q178","split":"test","topic":"weather_science","label":"hard","query":"Why do hurricanes weaken over land but sometimes strengthen again? Explain the energy budget."}
+{"id":"q179","split":"test","topic":"weather_science","label":"hard","query":"Estimate how much heavier rainfall gets per degree of warming and derive the scaling behind it."}
+{"id":"q180","split":"test","topic":"weather_science","label":"hard","query":"A village floods every third spring. Compare a dam, wetland restoration and relocation as responses."}
+{"id":"q181","split":"test","topic":"kubernetes","label":"easy","query":"What is a pod in Kubernetes?"}
+{"id":"q182","split":"test","topic":"kubernetes","label":"easy","query":"Which kubectl command lists all namespaces?"}
+{"id":"q183","split":"test","topic":"kubernetes","label":"easy","query":"What does the abbreviation k8s mean?"}
+{"id":"q184","split":"test","topic":"kubernetes","label":"hard","query":"Pods restart every 11 minutes with exit code 137 but memory graphs look flat. What could explain it?"}
+{"id":"q185","split":"test","topic":"kubernetes","label":"hard","query":"Design a multi-tenant cluster setup for 30 teams with cost attribution and strong isolation."}
+{"id":"q186","split":"test","topic":"kubernetes","label":"hard","query":"Compare horizontal and vertical autoscaling for a bursty Java service with a 90-second warm-up."}
+{"id":"q187","split":"test","topic":"art","label":"easy","query":"Who painted the Mona Lisa?"}
+{"id":"q188","split":"test","topic":"art","label":"easy","query":"What are the three primary colours in painting?"}
+{"id":"q189","split":"test","topic":"art","label":"easy","query":"In which city is the Louvre?"}
+{"id":"q190","split":"test","topic":"art","label":"hard","query":"Trace how photography changed the aims of painting between 1840 and 1910 and question the usual story."}
+{"id":"q191","split":"test","topic":"art","label":"hard","query":"Can a forged painting be as good as the original? Take a position and defend it."}
+{"id":"q192","split":"test","topic":"art","label":"hard","query":"Curate an exhibition of twelve works on migration, explaining the order and what each pairing argues."}
+{"id":"q193","split":"test","topic":"algorithms","label":"easy","query":"What is the time complexity of binary search?"}
+{"id":"q194","split":"test","topic":"algorithms","label":"easy","query":"What does FIFO stand for?"}
+{"id":"q195","split":"test","topic":"algorithms","label":"easy","query":"Is bubble sort a stable sorting algorithm?"}
+{"id":"q196","split":"test","topic":"algorithms","label":"hard","query":"Prove that comparison sorting needs at least n log n comparisons in the worst case."}
+{"id":"q197","split":"test","topic":"algorithms","label":"hard","query":"Is P equal to NP?"}
+{"id":"q198","split":"test","topic":"algorithms","label":"hard","query":"Design a data structure that supports insert, delete and get-random in constant time with duplicates allowed, and prove the bounds."}
+{"id":"q199","split":"test","topic":"parenting","label":"easy","query":"At what age do babies usually start walking?"}
+{"id":"q200","split":"test","topic":"parenting","label":"easy","query":"How many hours of sleep does a newborn need per day?"}
+{"id":"q201","split":"test","topic":"parenting","label":"easy","query":"At what age do children usually lose their first tooth?"}
+{"id":"q202","split":"test","topic":"parenting","label":"hard","query":"My eight-year-old refuses school every Monday but is fine by Wednesday. Think through the causes and how to approach each."}
+{"id":"q203","split":"test","topic":"parenting","label":"hard","query":"Create a screen-time agreement for children aged 6, 11 and 15 that feels fair to all of them, and explain the reasoning."}
+{"id":"q204","split":"test","topic":"parenting","label":"hard","query":"Does early reading instruction help in the long run? Weigh the conflicting evidence."}
+{"id":"q205","split":"test","topic":"energy","label":"easy","query":"What unit is electrical power measured in?"}
+{"id":"q206","split":"test","topic":"energy","label":"easy","query":"What does LED stand for?"}
+{"id":"q207","split":"test","topic":"energy","label":"easy","query":"What does a solar panel convert sunlight into?"}
+{"id":"q208","split":"test","topic":"energy","label":"hard","query":"Size a solar and battery system for a cabin that uses 6 kWh a day and must survive four cloudy days, showing the calculation."}
+{"id":"q209","split":"test","topic":"energy","label":"hard","query":"Can a grid run on wind and solar alone? Identify the binding constraint and what it would cost to relax it."}
+{"id":"q210","split":"test","topic":"energy","label":"hard","query":"Heat pump or gas boiler for a poorly insulated 1930s house? Compare them over 15 years."}
+{"id":"q211","split":"test","topic":"databases","label":"easy","query":"What does ACID stand for in databases?"}
+{"id":"q212","split":"test","topic":"databases","label":"easy","query":"What is a primary key?"}
+{"id":"q213","split":"test","topic":"databases","label":"easy","query":"What is the default port of PostgreSQL?"}
+{"id":"q214","split":"test","topic":"databases","label":"hard","query":"Replica lag spikes to ten minutes every night, although write volume is flat. Find the likely causes and how to verify them."}
+{"id":"q215","split":"test","topic":"databases","label":"hard","query":"Explain how snapshot isolation allows write skew, with a concrete example, and compare the ways to prevent it."}
+{"id":"q216","split":"test","topic":"databases","label":"hard","query":"Pick a sharding key for a chat app with a few huge group chats and many tiny ones, and defend it."}
+{"id":"q217","split":"test","topic":"career","label":"easy","query":"What does CV stand for?"}
+{"id":"q218","split":"test","topic":"career","label":"easy","query":"How many pages should a resume usually be?"}
+{"id":"q219","split":"test","topic":"career","label":"easy","query":"What is a notice period?"}
+{"id":"q220","split":"test","topic":"career","label":"hard","query":"I have two offers: one pays 20% more, the other has a better manager and visa risk. Help me reason to a decision."}
+{"id":"q221","split":"test","topic":"career","label":"hard","query":"Write a plan for giving difficult feedback to a senior colleague who is also a friend, anticipating three reactions."}
+{"id":"q222","split":"test","topic":"career","label":"hard","query":"How should a team of six engineers be restructured after losing its two most senior people mid-project?"}
+{"id":"q223","split":"test","topic":"logic","label":"easy","query":"What is the negation of 'all cats are black'?"}
+{"id":"q224","split":"test","topic":"logic","label":"easy","query":"What is the next number in the sequence 2, 4, 6, 8?"}
+{"id":"q225","split":"test","topic":"logic","label":"easy","query":"What does XOR return when both inputs are true?"}
+{"id":"q226","split":"test","topic":"logic","label":"hard","query":"Twelve coins, one is fake and may be heavier or lighter. Find it in three weighings."}
+{"id":"q227","split":"test","topic":"logic","label":"hard","query":"Four people cross a bridge at night in 1, 2, 5 and 10 minutes with one torch and at most two at a time. Find the fastest schedule and prove it is optimal."}
+{"id":"q228","split":"test","topic":"logic","label":"hard","query":"Show that no consistent formal system containing arithmetic can prove its own consistency."}
+{"id":"q229","split":"test","topic":"business_writing","label":"easy","query":"What does 'FYI' mean?"}
+{"id":"q230","split":"test","topic":"business_writing","label":"easy","query":"Give a synonym for 'important'."}
+{"id":"q231","split":"test","topic":"business_writing","label":"easy","query":"How do you end a formal letter to someone whose name you know?"}
+{"id":"q232","split":"test","topic":"business_writing","label":"hard","query":"Write a proposal that convinces a sceptical finance director to fund a security audit, anticipating her objections."}
+{"id":"q233","split":"test","topic":"business_writing","label":"hard","query":"Turn conflicting requirements from sales, legal and engineering into one specification and flag what cannot be reconciled."}
+{"id":"q234","split":"test","topic":"business_writing","label":"hard","query":"Critique this strategy: 'we will win by being cheaper and better than everyone', and rebuild it into something testable."}
+{"id":"q235","split":"test","topic":"transport","label":"easy","query":"What does ABS stand for in cars?"}
+{"id":"q236","split":"test","topic":"transport","label":"easy","query":"How many wheels does a standard bicycle have?"}
+{"id":"q237","split":"test","topic":"transport","label":"easy","query":"What is the usual speed limit on motorways in France in km/h?"}
+{"id":"q238","split":"test","topic":"transport","label":"hard","query":"Why does adding a road lane often fail to reduce congestion? Model it and say when it would work."}
+{"id":"q239","split":"test","topic":"transport","label":"hard","query":"Redesign a bus network for a town of 90,000 with half the current budget, stating what you would measure."}
+{"id":"q240","split":"test","topic":"transport","label":"hard","query":"Compare electric and hydrogen trucks for 600 km routes on cost, weight and charging time."}
